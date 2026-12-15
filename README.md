@@ -12,7 +12,7 @@
 
 <!-- 🏷️ Glowing Neon Badges -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=thanapat2103&label=PROFILE+VIEWS&color=f72585&style=for-the-badge" alt="Profile Views" />
+    <img src="https://hits.sh/github.com/thanapat2103.svg?style=for-the-badge&label=PROFILE%20VIEWS&color=f72585&labelColor=0d1117&extraCount=35" alt="Profile Views" />
   <a href="https://github.com/thanapat2103?tab=followers">
     <img src="https://img.shields.io/github/followers/thanapat2103?label=Followers&style=for-the-badge&color=0d1117&logo=github&labelColor=7c3aed" alt="Followers" />
   </a>
