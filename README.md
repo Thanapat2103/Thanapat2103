@@ -28,7 +28,7 @@
 
 ### 🧑‍💻 About Me
 
-<img align="right" width="250" style="border-radius: 16px;" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3ZqMzY3aTg3dzNuemZzZWlucjhncDhucDR2eDJhN2VtcXZ1ZmF3byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/66M6ZwJkTLYikvhrqZ/giphy.gif" alt="Debug Mode ON" />
+<img align="right" width="250" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3ZqMzY3aTg3dzNuemZzZWlucjhncDhucDR2eDJhN2VtcXZ1ZmF3byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/66M6ZwJkTLYikvhrqZ/giphy.gif" alt="Debug Mode ON" />
 
 ```ts
 const thanapat = {
@@ -88,9 +88,9 @@ const thanapat = {
 
 <br/><br/>
 
-<!-- Contribution Activity Graph -->
+<!-- Contribution Summary & Activity Graph -->
 <a href="https://github.com/thanapat2103">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=thanapat2103&bg_color=0d1117&color=94a3b8&line=06b6d4&point=22d3ee&area=true&area_color=0891b2&hide_border=false&border_color=1e293b&radius=12" alt="Contribution Graph" />
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thanapat2103&theme=github_dark" alt="Contribution Graph" />
 </a>
 
 </div>
