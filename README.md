@@ -33,7 +33,7 @@
 
 ```ts
 const thanapat = {
-  codename   : "Piscesx2103",
+  codename   : "Piscesx",
   name       : "Thanapat Aiamsaart",
   university : "University of Phayao 🎓",
   base       : "Phayao, Thailand 🇹🇭",
@@ -161,4 +161,4 @@ Cloud    (Google Cloud Platform)          ███████████░�
 </div>
 
 <!-- 🌈 Animated Neon Gradient Wave Footer (Capsule Render) -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f72585,35:7c3aed,70:00bbf9,100:00f5d4&height=135&section=footer&text=Thanks%20for%20stopping%20by!%20Keep%20coding%20%26%20stay%20awesome%20%F0%9F%9A%80&fontSize=18&fontColor=ffffff&fontAlignY=68&animation=twinkling" alt="Animated Gradient Footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f72585,35:7c3aed,70:00bbf9,100:00f5d4&height=135&section=footer&text=Thanks%20for%20stopping%20by!%20Keep%20coding%20and%20stay%20awesome%20%F0%9F%9A%80&fontSize=18&fontColor=ffffff&fontAlignY=68&animation=twinkling" alt="Animated Gradient Footer" />
