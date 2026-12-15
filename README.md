@@ -29,7 +29,7 @@
 
 ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="28" align="center" /> Developer Profile
 
-<img align="right" width="260" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3ZqMzY3aTg3dzNuemZzZWlucjhncDhucDR2eDJhN2VtcXZ1ZmF3byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/66M6ZwJkTLYikvhrqZ/giphy.gif" alt="Debug Mode ON" />
+<!--<img align="right" width="260" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3ZqMzY3aTg3dzNuemZzZWlucjhncDhucDR2eDJhN2VtcXZ1ZmF3byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/66M6ZwJkTLYikvhrqZ/giphy.gif" alt="Debug Mode ON" />-->
 
 ```ts
 const thanapat = {
